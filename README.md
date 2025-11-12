@@ -11,14 +11,29 @@
 - 将输出保存到 `output/output.json` 和 `output/output.md`。
 
 ## 环境准备
-1. 在本项目目录创建虚拟环境并安装依赖：
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   pip install -r requirements.txt
-   ```
 
-2. 配置 API 密钥（任选其一）：
+### 1. 创建并激活虚拟环境
+本项目使用 Python 虚拟环境来管理依赖，避免与系统 Python 包冲突。
+
+```bash
+# 创建虚拟环境
+python3 -m venv .venv
+
+# 激活虚拟环境（macOS/Linux）
+source .venv/bin/activate
+
+# 激活虚拟环境（Windows）
+.venv\Scripts\activate
+```
+
+激活后，命令行提示符前会显示 `(.venv)`，表示已进入虚拟环境。
+
+### 2. 安装依赖
+```bash
+pip install -r requirements.txt
+```
+
+### 3. 配置 API 密钥（任选其一）
    - 方式 A：在系统环境中设置：
      ```bash
      export OPENAI_API_KEY="你的密钥"
